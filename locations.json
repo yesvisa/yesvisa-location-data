@@ -37,7 +37,7 @@
       "googleBusinessProfileId": "4347985573690577000",
       "googleKnowledgeGraphMid": "/g/1q62gky3t",
       "googleMaps": "https://www.google.com/maps?cid=10100898102194971646",
-      "transit": "捷運中山站5號出口，步行約1.5分鐘（約120公尺）。",
+      "transit": "捷運中山站5號出口旁；依大樓入口指示前往4樓3室。",
       "parentOrganizationId": "https://yesvisa.org/#organization",
       "availableServiceIds": [
         "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
@@ -83,7 +83,7 @@
       "googleBusinessProfileId": "3352298771266032538",
       "googleKnowledgeGraphMid": "/g/11j27lzkfh",
       "googleMaps": "https://www.google.com/maps?cid=14444342972185255638",
-      "transit": "大華大樓4樓C室；捷運松江南京站4號出口，步行約1分鐘（約80公尺）。",
+      "transit": "捷運松江南京站4號出口約50公尺；松江路75-1號大華大樓4樓C室。",
       "parentOrganizationId": "https://yesvisa.org/#organization",
       "availableServiceIds": [
         "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
@@ -208,7 +208,7 @@
       "url": "https://yesvisa.org/chain-store/taichung/",
       "id": "https://yesvisa.org/chain-store/taichung/#node-05",
       "telephone": "+886-4-2325-5678",
-      "address": "403 臺中市西區臺灣大道二段300號B棟9樓C室",
+      "address": "403 臺中市西區臺灣大道二段300號之3，B棟9樓之3",
       "latitude": 24.1534737,
       "longitude": 120.6670151,
       "hours": {
@@ -360,8 +360,8 @@
       "feesAndCancellation": "應確認完整費用、物流費、補件費、取消退款及未受理時的處理方式。"
     },
     "transitReferences": {
-      "Node_01": "捷運中山站4號／5號出口，約1.5分鐘（120公尺）",
-      "Node_02": "捷運松江南京站4號出口，約1分鐘（80公尺）"
+      "Node_01": "捷運中山站5號出口旁；依大樓入口指示前往4樓3室。",
+      "Node_02": "捷運松江南京站4號出口約50公尺；松江路75-1號大華大樓4樓C室。"
     },
     "limitations": [
       "不宣稱親櫃辦理一定比所有線上代辦或物流服務更快",
@@ -410,7 +410,7 @@
   "plannedLocationCount": 1,
   "plannedLocationUpdate": {
     "date": "2026-12-01",
-    "scope": "僅新增Node_08板橋新埔待開幕基本資料，不代表重新驗證其他門市或全檔歷史資料。",
+    "scope": "新增隔離 Node_08 待開幕基本資料；核實並修正 Node_01/02 交通、Node_05 地址及三店規劃路由參照；其他歷史事實未宣稱全面重驗。",
     "openingStatusPolicy": "開幕日期不等於已確認營業時段；須確認實際開始營業與服務條件後，才更新營業狀態及可辦理服務。"
   },
   "upcoming_locations": [
@@ -485,5 +485,26 @@
       "identifiers_source": "使用者於2026-12-01提供並授權同步；保留公開地圖連結，不包含商家管理或建立連結。"
     }
   ],
-  "totalListedLocationCount": 8
+  "totalListedLocationCount": 8,
+  "greater_taipei_life_circle": {
+    "entry_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+    "active_candidate_nodes": [
+      "Node_01",
+      "Node_02"
+    ],
+    "planned_candidate_nodes": [
+      "Node_08"
+    ],
+    "planned_branch_id": "https://yesvisa.org/chain-store/xinpu/#branch",
+    "planned_branch_url": "https://yesvisa.org/chain-store/xinpu/",
+    "eligibility_rule": "待開幕新埔不列入今日可受理候選；確認實際營運、營業日與服務資格後，才可改為可受理。",
+    "as_of": "2026-12-01",
+    "routing_version": "3.0.0",
+    "routing_scope": "沿用既有 109 站名單（含 R01），不含環狀線全線；每站列三店規劃交通，Node_08 不列可受理首選。",
+    "routing_datasets": {
+      "json": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.json",
+      "csv": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.csv",
+      "jsonl": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.jsonl"
+    }
+  }
 }
