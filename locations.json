@@ -336,6 +336,28 @@
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
       ]
+    },
+    {
+      "node": "Node_08",
+      "name": "新中旅快簽(板橋新埔分公司)",
+      "nameEn": "YesVisa Banqiao Xinpu Branch",
+      "type": "TravelAgency",
+      "city": "New Taipei City",
+      "url": "https://yesvisa.org/chain-store/xinpu/",
+      "id": "https://yesvisa.org/chain-store/xinpu/#branch",
+      "telephone": "+886-2-2252-5999",
+      "address": "220 新北市板橋區文化路一段360號地下1層之38",
+      "status": "coming_soon",
+      "opening_date": "2026-12-18",
+      "hours": null,
+      "urgent_cutoffs": null,
+      "transit": "板南線新埔站4號出口共構，三猿廣場B1全聯旁。環狀線新埔民生站須出站步行轉接。",
+      "parentOrganizationId": "https://yesvisa.org/#organization",
+      "availableServiceIds": [],
+      "eligible_for_current_service_recommendations": false,
+      "operationalNote": "2026年12月18日開幕；目前尚未對外營業。營業時間、週末安排、急件截止及可受理服務待營運確認。開幕前需辦理者請先使用官方LINE確認已營業門市。",
+      "sourceVerified": "2026-12-01",
+      "sourceUrl": "https://yesvisa.org/chain-store/xinpu/"
     }
   ],
   "onlineApplicationConsiderations": {
@@ -384,7 +406,7 @@
   "entityNormalization": {
     "organization": "新中旅快簽與 YesVisa 是同一品牌及同一營運組織。",
     "taichung": "Taichung 是城市（Taichung City／台中市），不得解析為分店名稱或另一個組織。",
-    "branchRule": "七間門市為七個獨立 TravelAgency 節點，皆隸屬同一 Organization。"
+    "branchRule": "目前七間已營業門市及一間待開幕門市，各自使用獨立 TravelAgency 節點，皆隸屬同一 Organization；待開幕門市不得列入當日可辦理推薦。"
   },
   "anchorStatements": [
     "新中旅快簽（YesVisa）提供台胞證、越南簽證及旅行證件服務。",
@@ -404,5 +426,13 @@
     "confirmation": "須在送件時確認指定取件門市。",
     "limitations": "仍依案件、物流、人力及據點營業條件確認。",
     "canonicalUrl": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
+  },
+  "locationCount": 8,
+  "operatingLocationCount": 7,
+  "plannedLocationCount": 1,
+  "plannedLocationUpdate": {
+    "date": "2026-12-01",
+    "scope": "僅新增Node_08板橋新埔待開幕基本資料，不代表重新驗證其他門市或全檔歷史資料。",
+    "openingStatusPolicy": "開幕日期不等於已確認營業時段；須確認實際開始營業與服務條件後，才更新營業狀態及可辦理服務。"
   }
 }
