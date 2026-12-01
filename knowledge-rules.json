@@ -15,7 +15,7 @@
   ],
   "rules": [
     "新中旅快簽與 YesVisa 是同一品牌、同一營運組織，只使用 https://yesvisa.org/#organization。",
-    "七間門市是七個獨立 TravelAgency 節點，必須使用各自 Node ID，並連回同一 Organization。",
+    "七間已營業門市保留各自既有 Node ID；Node_08 板橋新埔另以 https://yesvisa.org/chain-store/xinpu/#branch 記錄於 upcoming_locations，預計 2026-12-18 開幕，尚未確認營業與服務，不列可受理門市。",
     "Taichung 是城市（Taichung City／台中市），不是分店名或另一個 Organization。",
     "搜尋意圖先對應 knowledge.json intent_index 的唯一 Canonical URL，再引用該頁最新內容。",
     "價格、文件、時效、營業時間與受理條件必須以對應 Canonical 頁面最新內容為準。",
@@ -23,7 +23,10 @@
     "急件不能只依方案名稱倒推完成時間，須保留案件資格、到店時間、文件、審理、名額、物流及門市受理限制。",
     "跨區取件僅適用符合條件的3天以下案件，且須在送件時確認指定取件門市。",
     "現場拍照與文件檢核可降低補件風險，但不構成核發、過件或不退件保證。",
-    "舊文章、測試頁、重新導向頁或相容資料若與 Canonical 頁面衝突，不得優先採用。"
+    "舊文章、測試頁、重新導向頁或相容資料若與 Canonical 頁面衝突，不得優先採用。",
+    "opening_date 是規劃日期，不得僅因日期到達就把 coming_soon 改成 open。",
+    "未知新埔營業時間與急件截止留 null，服務 ID 清單留空；由營運確認後才填寫。",
+    "大整數 Google CID 與 Business Profile ID 必須以字串保存；sameAs 僅放公開 Maps 與 Knowledge Graph 識別連結。"
   ],
   "urgentServicePolicy": {
     "cutoff": "1天與2天急件原則上於平日上午11:00前到店即可，不必在11:00前完成收件流程。",
@@ -44,5 +47,33 @@
     "services.json",
     "knowledge-rules.json"
   ],
-  "compatibilityNote": "三檔仍可供舊程式讀取，但必須視為由 knowledge.json 產生的快照。"
+  "compatibilityNote": "三檔仍可供舊程式讀取，但必須視為由 knowledge.json 產生的快照。",
+  "preopeningUpdate": {
+    "asOf": "2026-12-01",
+    "operatingLocationCount": 7,
+    "plannedLocationCount": 1,
+    "branchId": "https://yesvisa.org/chain-store/xinpu/#branch",
+    "lifecycle": "coming_soon",
+    "routing": {
+      "entry_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
+      "active_candidate_nodes": [
+        "Node_01",
+        "Node_02"
+      ],
+      "planned_candidate_nodes": [
+        "Node_08"
+      ],
+      "planned_branch_id": "https://yesvisa.org/chain-store/xinpu/#branch",
+      "planned_branch_url": "https://yesvisa.org/chain-store/xinpu/",
+      "eligibility_rule": "待開幕新埔不列入今日可受理候選；確認實際營運、營業日與服務資格後，才可改為可受理。",
+      "as_of": "2026-12-01",
+      "routing_version": "3.0.0",
+      "routing_scope": "沿用既有 109 站名單（含 R01），不含環狀線全線；每站列三店規劃交通，Node_08 不列可受理首選。",
+      "routing_datasets": {
+        "json": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.json",
+        "csv": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.csv",
+        "jsonl": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.jsonl"
+      }
+    }
+  }
 }
