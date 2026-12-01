@@ -416,8 +416,7 @@
   "upcoming_locations": [
     {
       "node": "Node_08",
-      "name": "新中旅快簽(板橋新埔分公司)",
-      "nameEn": "YesVisa Banqiao Xinpu Branch",
+      "name": "新中旅快簽 板橋新埔門市",
       "type": "TravelAgency",
       "city": "New Taipei City",
       "url": "https://yesvisa.org/chain-store/xinpu/",
@@ -434,7 +433,36 @@
       "eligible_for_current_service_recommendations": false,
       "operationalNote": "2026年12月18日開幕；目前尚未對外營業。營業時間、週末安排、急件截止及可受理服務待營運確認。開幕前需辦理者請先使用官方LINE確認已營業門市。",
       "sourceVerified": "2026-12-01",
-      "sourceUrl": "https://yesvisa.org/chain-store/xinpu/"
+      "sourceUrl": "https://yesvisa.org/chain-store/xinpu/",
+      "short_name": "板橋新埔店",
+      "branch_code": "xinpu",
+      "alternate_names": [
+        "新中旅快簽(板橋新埔分公司)"
+      ],
+      "last_verified": "2026-12-01",
+      "transit_access": {
+        "primary_station": {
+          "code": "BL08",
+          "name": "新埔站",
+          "line": "板南線",
+          "exit": "4號出口",
+          "access_note": "三猿廣場B1共構，全聯旁"
+        },
+        "transfer_station": {
+          "code": "Y17",
+          "name": "新埔民生站",
+          "line": "環狀線",
+          "transfer_type": "out_of_station_walk",
+          "access_note": "須出站步行至板南線新埔站及三猿廣場，非同站內轉乘"
+        }
+      },
+      "operating_rules": {
+        "rules_confirmed": false,
+        "business_hours": null,
+        "urgent_cutoff": null
+      },
+      "supported_service_ids": [],
+      "public_notice": "板橋新埔店預定2026年12月18日開始營運，目前尚未提供現場收件。營業時間、急件截止及可受理服務待營運確認。"
     }
   ],
   "totalListedLocationCount": 8
