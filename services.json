@@ -786,5 +786,13 @@
     "limitations": "仍依案件、物流、人力及據點營業條件確認。",
     "canonicalUrl": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
   },
-  "vietnamVisaRules": "尚未申請的新案件最快約4小時方案，須先確認可受理，不保證核發。"
+  "vietnamVisaRules": "尚未申請的新案件最快約4小時方案，須先確認可受理，不保證核發。",
+  "plannedBranchPolicy": {
+    "asOf": "2026-12-01",
+    "upcomingNodes": [
+      "Node_08"
+    ],
+    "rule": "保留既有 19 個服務 ID 及原有受理映射；待開幕 Node_08 沒有已確認服務資格，不得自動加入 availableAtNodes、available_at 或推薦。",
+    "serviceIdsChanged": false
+  }
 }
