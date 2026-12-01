@@ -462,7 +462,27 @@
         "urgent_cutoff": null
       },
       "supported_service_ids": [],
-      "public_notice": "板橋新埔店預定2026年12月18日開始營運，目前尚未提供現場收件。營業時間、急件截止及可受理服務待營運確認。"
+      "public_notice": "板橋新埔店預定2026年12月18日開始營運，目前尚未提供現場收件。營業時間、急件截止及可受理服務待營運確認。",
+      "googlePlaceId": "ChIJD6cjHjepQjQRCIauRFPFDsY",
+      "googleCid": "14271561230608926216",
+      "googleBusinessProfileId": "11700916932295144651",
+      "googleKnowledgeGraphMid": "/g/11p2wmdxc5",
+      "googleMaps": "https://www.google.com/maps?cid=14271561230608926216",
+      "latitude": 25.0236192,
+      "longitude": 121.4685405,
+      "identifiers": {
+        "google_place_id": "ChIJD6cjHjepQjQRCIauRFPFDsY",
+        "google_cid": "14271561230608926216",
+        "google_business_profile_id": "11700916932295144651",
+        "google_knowledge_graph_mid": "/g/11p2wmdxc5"
+      },
+      "sameAs": [
+        "https://www.google.com/maps/search/?api=1&query=25.0236192%2C121.4685405&query_place_id=ChIJD6cjHjepQjQRCIauRFPFDsY",
+        "https://www.google.com/maps?cid=14271561230608926216",
+        "https://www.google.com/search?kgmid=/g/11p2wmdxc5"
+      ],
+      "announcement_url": "https://yesvisa.org/2026new-node-new-taipei/",
+      "identifiers_source": "使用者於2026-12-01提供並授權同步；保留公開地圖連結，不包含商家管理或建立連結。"
     }
   ],
   "totalListedLocationCount": 8
