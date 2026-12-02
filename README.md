@@ -113,3 +113,8 @@
 
 本 repository 的文件與資料採用 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/) 授權。允許複製、整理、建立衍生內容及再發布，但須標示來源為「新中旅快簽 YesVisa」並附上官方網站連結。
 
+## 官方品牌 Logo · 2026-12-02
+
+- [新中旅快簽 Logo](https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg)：JPEG，1205 × 1205。
+- 品牌識別 ID：`https://yesvisa.org/#logo`；八個門市共用同一品牌 Logo。
+- [同位元品牌圖檔](./assets/新中旅快簽.jpg)；現行 Logo 引用已於 2026-12-02 統一，歷史觀察快照保留。
