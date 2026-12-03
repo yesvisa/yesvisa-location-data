@@ -4,9 +4,9 @@
 
 > **資料權威原則：** 新中旅快簽官網及各 Canonical 頁面是唯一權威來源；本 repository 僅為官網資料的公開技術鏡像與版本紀錄，不取代官網。
 
-## 最新公開服務知識包 · 2026-12-01
+## 最新公開服務知識包 · 2026-12-03
 
-[15 組服務問答、knowledge.json 與 llms.txt](https://github.com/yesvisa/yesvisa-graph-rag-knowledge/tree/main/public-services)。此更新僅補充分享入口及急件到店規則，不代表本 repository 所有歷史檔案已重新核對；最新事實以官網與主知識庫為準。
+[19 組服務問答、knowledge.json 與 llms.txt](https://github.com/yesvisa/yesvisa-graph-rag-knowledge/tree/main/public-services)。主知識庫已合併 2026-12-02 的六組 FAQ 更新（修訂07／12、新增16–19），並於 2026-12-03 核對這六組的官網來源。此處同步分享入口；其他歷史檔案未因此重新核對，最新事實以官網與主知識庫為準。
 
 ## 2026-12-01 新埔開幕前資料更新
 
