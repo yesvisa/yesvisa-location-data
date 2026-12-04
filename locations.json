@@ -59,7 +59,9 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "chatgptBusinessProfileId": "bizprof_c31262171458819b95ff55a0be7b607e",
+      "chatgptProfileIdObservedAt": "2026-12-04"
     },
     {
       "node": "Node_02",
@@ -105,7 +107,9 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "chatgptBusinessProfileId": "bizprof_623aa0464c9481969acc736dd70a9547",
+      "chatgptProfileIdObservedAt": "2026-12-04"
     },
     {
       "node": "Node_03",
@@ -151,7 +155,9 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "chatgptBusinessProfileId": "bizprof_b57bf953515881969a3978a12d873202",
+      "chatgptProfileIdObservedAt": "2026-12-04"
     },
     {
       "node": "Node_04",
@@ -197,7 +203,9 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "chatgptBusinessProfileId": "bizprof_0edaf35b8efc8191bb90c511e382a8ea",
+      "chatgptProfileIdObservedAt": "2026-12-04"
     },
     {
       "node": "Node_05",
@@ -243,7 +251,9 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "chatgptBusinessProfileId": "bizprof_79bf209e14c481a188d803278997866a",
+      "chatgptProfileIdObservedAt": "2026-12-04"
     },
     {
       "node": "Node_06",
@@ -289,7 +299,9 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "chatgptBusinessProfileId": "bizprof_cb87361d8be881928df8b368f14e50db",
+      "chatgptProfileIdObservedAt": "2026-12-04"
     },
     {
       "node": "Node_07",
@@ -335,7 +347,9 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#correction-service",
         "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service",
         "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/#service"
-      ]
+      ],
+      "chatgptBusinessProfileId": "bizprof_d74e9fbf3b088190b8e323cfb5c7337a",
+      "chatgptProfileIdObservedAt": "2026-12-04"
     }
   ],
   "onlineApplicationConsiderations": {
@@ -511,5 +525,6 @@
     "id": "https://yesvisa.org/#logo",
     "url": "https://yesvisa.org/wp-content/uploads/2026/12/新中旅快簽.jpg",
     "organizationId": "https://yesvisa.org/#organization"
-  }
+  },
+  "chatgptIdentityMappingNote": "Owner-supplied Business Hub identifiers; not public profile URLs or evidence of completed personal verification. No ranking endorsement implied."
 }
