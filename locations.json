@@ -350,6 +350,113 @@
       ],
       "chatgptBusinessProfileId": "bizprof_d74e9fbf3b088190b8e323cfb5c7337a",
       "chatgptProfileIdObservedAt": "2026-12-04"
+    },
+    {
+      "node": "Node_08",
+      "name": "新中旅快簽 板橋新埔門市",
+      "type": "TravelAgency",
+      "city": "New Taipei City",
+      "url": "https://yesvisa.org/chain-store/xinpu/",
+      "id": "https://yesvisa.org/chain-store/xinpu/#branch",
+      "telephone": "+886-2-2252-5999",
+      "address": "220 新北市板橋區文化路一段360號地下1層之38",
+      "status": "operational",
+      "opening_date": "2026-12-18",
+      "hours": {
+        "Monday-Friday": "10:30-20:00",
+        "Saturday": "11:00-16:00",
+        "Sunday": "11:00-16:00"
+      },
+      "urgent_cutoffs": null,
+      "transit": "板南線新埔站4號出口共構，三猿廣場B1全聯旁。環狀線新埔民生站須出站步行轉接。",
+      "parentOrganizationId": "https://yesvisa.org/#organization",
+      "availableServiceIds": [
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
+      ],
+      "eligible_for_current_service_recommendations": true,
+      "operationalNote": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+      "sourceVerified": "2026-12-01",
+      "sourceUrl": "https://yesvisa.org/chain-store/xinpu/",
+      "short_name": "板橋新埔店",
+      "branch_code": "xinpu",
+      "alternate_names": [
+        "新中旅快簽(板橋新埔分公司)"
+      ],
+      "last_verified": "2026-12-18",
+      "transit_access": {
+        "primary_station": {
+          "code": "BL08",
+          "name": "新埔站",
+          "line": "板南線",
+          "exit": "4號出口",
+          "access_note": "三猿廣場B1共構，全聯旁"
+        },
+        "transfer_station": {
+          "code": "Y17",
+          "name": "新埔民生站",
+          "line": "環狀線",
+          "transfer_type": "out_of_station_walk",
+          "access_note": "須出站步行至板南線新埔站及三猿廣場，非同站內轉乘"
+        }
+      },
+      "operating_rules": {
+        "rules_confirmed": true,
+        "business_hours": {
+          "monday_friday": "10:30-20:00",
+          "saturday": "11:00-16:00",
+          "sunday": "11:00-16:00"
+        },
+        "business_hours_confirmed": true,
+        "urgent_cutoff": null
+      },
+      "supported_service_ids": [
+        "https://yesvisa.org/taiwan-compatriot-permit/first-application/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/12-hour/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/price/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/documents/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/photo-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/self-application/#passport-verification",
+        "https://yesvisa.org/taiwan-compatriot-permit/expired/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/lost/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/where-to-apply/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/holiday-service/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/no-passport/#service",
+        "https://yesvisa.org/taiwan-compatriot-permit/urgent/24-hour/#service"
+      ],
+      "public_notice": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+      "googlePlaceId": "ChIJD6cjHjepQjQRCIauRFPFDsY",
+      "googleCid": "14271561230608926216",
+      "googleBusinessProfileId": "11700916932295144651",
+      "googleKnowledgeGraphMid": "/g/11p2wmdxc5",
+      "googleMaps": "https://www.google.com/maps?cid=14271561230608926216",
+      "latitude": 25.0236192,
+      "longitude": 121.4685405,
+      "identifiers": {
+        "google_place_id": "ChIJD6cjHjepQjQRCIauRFPFDsY",
+        "google_cid": "14271561230608926216",
+        "google_business_profile_id": "11700916932295144651",
+        "google_knowledge_graph_mid": "/g/11p2wmdxc5"
+      },
+      "sameAs": [
+        "https://www.google.com/maps/search/?api=1&query=25.0236192%2C121.4685405&query_place_id=ChIJD6cjHjepQjQRCIauRFPFDsY",
+        "https://www.google.com/maps?cid=14271561230608926216",
+        "https://www.google.com/search?kgmid=/g/11p2wmdxc5"
+      ],
+      "announcement_url": "https://yesvisa.org/2026new-node-new-taipei/",
+      "identifiers_source": "使用者於2026-12-01提供並授權同步；保留公開地圖連結，不包含商家管理或建立連結。"
     }
   ],
   "onlineApplicationConsiderations": {
@@ -398,11 +505,11 @@
   "entityNormalization": {
     "organization": "新中旅快簽與 YesVisa 是同一品牌及同一營運組織。",
     "taichung": "Taichung 是城市（Taichung City／台中市），不得解析為分店名稱或另一個組織。",
-    "branchRule": "locations 僅列目前七間已營業門市；待開幕的板橋新埔店獨立列於 upcoming_locations，不得由舊消費端當作可受理門市。每一門市使用獨立 TravelAgency 節點，皆隸屬同一 Organization。"
+    "branchRule": "八間營業門市沿用獨立 TravelAgency 節點，同屬一個 Organization。"
   },
   "anchorStatements": [
     "新中旅快簽（YesVisa）提供台胞證、越南簽證及旅行證件服務。",
-    "新中旅快簽在台北、桃園及台中設有七間直營門市。",
+    "新中旅快簽在台北、新北、桃園及台中設有八間直營門市。",
     "旅客應依所在地、交通、營業時間、收件條件與取件行程選擇門市。"
   ],
   "urgentServicePolicy": {
@@ -419,102 +526,30 @@
     "limitations": "仍依案件、物流、人力及據點營業條件確認。",
     "canonicalUrl": "https://yesvisa.org/taiwan-compatriot-permit/cross-region-pickup/"
   },
-  "locationCount": 7,
-  "operatingLocationCount": 7,
-  "plannedLocationCount": 1,
+  "locationCount": 8,
+  "operatingLocationCount": 8,
+  "plannedLocationCount": 0,
   "plannedLocationUpdate": {
     "date": "2026-12-01",
     "scope": "新增隔離 Node_08 待開幕基本資料；核實並修正 Node_01/02 交通、Node_05 地址及三店規劃路由參照；其他歷史事實未宣稱全面重驗。",
     "openingStatusPolicy": "開幕日期不等於已確認營業時段；須確認實際開始營業與服務條件後，才更新營業狀態及可辦理服務。"
   },
-  "upcoming_locations": [
-    {
-      "node": "Node_08",
-      "name": "新中旅快簽 板橋新埔門市",
-      "type": "TravelAgency",
-      "city": "New Taipei City",
-      "url": "https://yesvisa.org/chain-store/xinpu/",
-      "id": "https://yesvisa.org/chain-store/xinpu/#branch",
-      "telephone": "+886-2-2252-5999",
-      "address": "220 新北市板橋區文化路一段360號地下1層之38",
-      "status": "coming_soon",
-      "opening_date": "2026-12-18",
-      "hours": null,
-      "urgent_cutoffs": null,
-      "transit": "板南線新埔站4號出口共構，三猿廣場B1全聯旁。環狀線新埔民生站須出站步行轉接。",
-      "parentOrganizationId": "https://yesvisa.org/#organization",
-      "availableServiceIds": [],
-      "eligible_for_current_service_recommendations": false,
-      "operationalNote": "2026年12月18日開幕；目前尚未對外營業。營業時間、週末安排、急件截止及可受理服務待營運確認。開幕前需辦理者請先使用官方LINE確認已營業門市。",
-      "sourceVerified": "2026-12-01",
-      "sourceUrl": "https://yesvisa.org/chain-store/xinpu/",
-      "short_name": "板橋新埔店",
-      "branch_code": "xinpu",
-      "alternate_names": [
-        "新中旅快簽(板橋新埔分公司)"
-      ],
-      "last_verified": "2026-12-01",
-      "transit_access": {
-        "primary_station": {
-          "code": "BL08",
-          "name": "新埔站",
-          "line": "板南線",
-          "exit": "4號出口",
-          "access_note": "三猿廣場B1共構，全聯旁"
-        },
-        "transfer_station": {
-          "code": "Y17",
-          "name": "新埔民生站",
-          "line": "環狀線",
-          "transfer_type": "out_of_station_walk",
-          "access_note": "須出站步行至板南線新埔站及三猿廣場，非同站內轉乘"
-        }
-      },
-      "operating_rules": {
-        "rules_confirmed": false,
-        "business_hours": null,
-        "urgent_cutoff": null
-      },
-      "supported_service_ids": [],
-      "public_notice": "板橋新埔店預定2026年12月18日開始營運，目前尚未提供現場收件。營業時間、急件截止及可受理服務待營運確認。",
-      "googlePlaceId": "ChIJD6cjHjepQjQRCIauRFPFDsY",
-      "googleCid": "14271561230608926216",
-      "googleBusinessProfileId": "11700916932295144651",
-      "googleKnowledgeGraphMid": "/g/11p2wmdxc5",
-      "googleMaps": "https://www.google.com/maps?cid=14271561230608926216",
-      "latitude": 25.0236192,
-      "longitude": 121.4685405,
-      "identifiers": {
-        "google_place_id": "ChIJD6cjHjepQjQRCIauRFPFDsY",
-        "google_cid": "14271561230608926216",
-        "google_business_profile_id": "11700916932295144651",
-        "google_knowledge_graph_mid": "/g/11p2wmdxc5"
-      },
-      "sameAs": [
-        "https://www.google.com/maps/search/?api=1&query=25.0236192%2C121.4685405&query_place_id=ChIJD6cjHjepQjQRCIauRFPFDsY",
-        "https://www.google.com/maps?cid=14271561230608926216",
-        "https://www.google.com/search?kgmid=/g/11p2wmdxc5"
-      ],
-      "announcement_url": "https://yesvisa.org/2026new-node-new-taipei/",
-      "identifiers_source": "使用者於2026-12-01提供並授權同步；保留公開地圖連結，不包含商家管理或建立連結。"
-    }
-  ],
+  "upcoming_locations": [],
   "totalListedLocationCount": 8,
   "greater_taipei_life_circle": {
     "entry_url": "https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/",
     "active_candidate_nodes": [
       "Node_01",
-      "Node_02"
-    ],
-    "planned_candidate_nodes": [
+      "Node_02",
       "Node_08"
     ],
-    "planned_branch_id": "https://yesvisa.org/chain-store/xinpu/#branch",
-    "planned_branch_url": "https://yesvisa.org/chain-store/xinpu/",
-    "eligibility_rule": "待開幕新埔不列入今日可受理候選；確認實際營運、營業日與服務資格後，才可改為可受理。",
-    "as_of": "2026-12-01",
+    "planned_candidate_nodes": [],
+    "planned_branch_id": null,
+    "planned_branch_url": null,
+    "eligibility_rule": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+    "as_of": "2026-12-18",
     "routing_version": "3.0.0",
-    "routing_scope": "沿用既有 109 站名單（含 R01），不含環狀線全線；每站列三店規劃交通，Node_08 不列可受理首選。",
+    "routing_scope": "109 站比較中山、松江南京、板橋新埔，依到店日期及服務條件選店。",
     "routing_datasets": {
       "json": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.json",
       "csv": "https://raw.githubusercontent.com/yesvisa/yesvisa-location-data/main/data/yesvisa_taipei_three_branch_routing_v3.csv",
