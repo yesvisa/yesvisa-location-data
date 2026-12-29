@@ -18,7 +18,7 @@
 | Node_02 | 松江南京 | https://yesvisa.org/chain-store/songjiangnanjing/#node-02 |
 | Node_08 | 板橋新埔 | https://yesvisa.org/chain-store/xinpu/#branch |
 
-- [新埔門市](https://yesvisa.org/chain-store/xinpu/) 已確認自 2026-12-18 起受理現場收件，平日 10:30–20:00，週六日 11:00–16:00；2026-12-25、12-26 公休，12-27 特別營業 11:00–16:00。每次到店仍須核對最新公告。
+- [新埔門市](https://yesvisa.org/chain-store/xinpu/) 已確認自 2026-12-18 起受理現場收件，平日 10:30–20:00，週六日 11:00–16:00；2027-01-01、01-02 八店公休，01-03 八店特別營業 11:00–16:00。週末可收件，製證工作天另計。每次到店仍須核對最新公告。
 - [大台北捷運生活圈](https://yesvisa.org/taipei-metro-taiwan-compatriot-permit-routing/) 與 AI Agent 應同時比較中山、松江南京、板橋新埔。三店列入候選不等於每個日期或每種服務都可受理。
 - 三店路由維持 V3 `version=3.0.0`，營運及推薦修訂 `revision=2026-12-18-xinpu-operating`：[JSON](data/yesvisa_taipei_three_branch_routing_v3.json)／[CSV](data/yesvisa_taipei_three_branch_routing_v3.csv)／[JSONL](data/yesvisa_taipei_three_branch_routing_v3.jsonl)。
 - 資料仍為 **109 個唯一車站、每站三店候選、合計 327 條路線**，不代表完整環狀線覆蓋。新埔民生 Y17 與新埔 BL08 是不同車站，須出站步行轉接，未估步行分鐘。
