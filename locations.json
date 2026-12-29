@@ -73,7 +73,30 @@
           "new_review_count": 44
         },
         "source_url": "https://maps.google.com/maps?cid=10100898102194971646"
-      }
+      },
+      "specialOpeningHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-01-02",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-03",
+          "validThrough": "2027-01-03",
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ]
     },
     {
       "node": "Node_02",
@@ -133,7 +156,30 @@
           "new_review_count": 13
         },
         "source_url": "https://maps.google.com/maps?cid=14444342972185255638"
-      }
+      },
+      "specialOpeningHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-01-02",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-03",
+          "validThrough": "2027-01-03",
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ]
     },
     {
       "node": "Node_03",
@@ -193,7 +239,30 @@
           "new_review_count": 34
         },
         "source_url": "https://maps.google.com/maps?cid=7910552072751455170"
-      }
+      },
+      "specialOpeningHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-01-02",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-03",
+          "validThrough": "2027-01-03",
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ]
     },
     {
       "node": "Node_04",
@@ -253,7 +322,30 @@
           "new_review_count": 27
         },
         "source_url": "https://maps.google.com/maps?cid=10446437545600394423"
-      }
+      },
+      "specialOpeningHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-01-02",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-03",
+          "validThrough": "2027-01-03",
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ]
     },
     {
       "node": "Node_05",
@@ -313,7 +405,30 @@
           "new_review_count": 24
         },
         "source_url": "https://maps.google.com/maps?cid=13196621270962728121"
-      }
+      },
+      "specialOpeningHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-01-02",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-03",
+          "validThrough": "2027-01-03",
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ]
     },
     {
       "node": "Node_06",
@@ -373,7 +488,30 @@
           "new_review_count": 19
         },
         "source_url": "https://maps.google.com/maps?cid=10087730186133473367"
-      }
+      },
+      "specialOpeningHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-01-02",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-03",
+          "validThrough": "2027-01-03",
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ]
     },
     {
       "node": "Node_07",
@@ -433,7 +571,30 @@
           "new_review_count": 9
         },
         "source_url": "https://maps.google.com/maps?cid=14227604125463782479"
-      }
+      },
+      "specialOpeningHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-01-02",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-03",
+          "validThrough": "2027-01-03",
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ]
     },
     {
       "node": "Node_08",
@@ -475,7 +636,7 @@
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#service"
       ],
       "eligible_for_current_service_recommendations": true,
-      "operationalNote": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+      "operationalNote": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
       "sourceVerified": "2026-12-01",
       "sourceUrl": "https://yesvisa.org/chain-store/xinpu/",
       "short_name": "板橋新埔店",
@@ -530,7 +691,7 @@
         "https://yesvisa.org/vietnamvisa/price/#service",
         "https://yesvisa.org/vietnamvisa/24-4hours-vn-visa/#service"
       ],
-      "public_notice": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+      "public_notice": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
       "googlePlaceId": "ChIJD6cjHjepQjQRCIauRFPFDsY",
       "googleCid": "14271561230608926216",
       "googleBusinessProfileId": "11700916932295144651",
@@ -562,7 +723,30 @@
           "new_review_count": 7
         },
         "source_url": "https://maps.google.com/maps?cid=14271561230608926216"
-      }
+      },
+      "specialOpeningHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-01",
+          "validThrough": "2027-01-01",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-02",
+          "validThrough": "2027-01-02",
+          "opens": "00:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "validFrom": "2027-01-03",
+          "validThrough": "2027-01-03",
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ]
     }
   ],
   "onlineApplicationConsiderations": {
@@ -652,7 +836,7 @@
     "planned_candidate_nodes": [],
     "planned_branch_id": null,
     "planned_branch_url": null,
-    "eligibility_rule": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2026 年 12 月 25、26 日公休，27 日 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
+    "eligibility_rule": "板橋新埔店已於 2026 年 12 月 18 日正式收件，平日 10:30–20:00，週六日 11:00–16:00。2027 年 1 月 1、2 日八店公休，1 月 3 日（日）八店 11:00–16:00 特別營業。一般件可直接到店，急件先以 LINE 確認。",
     "as_of": "2026-12-18",
     "routing_version": "3.0.0",
     "routing_scope": "109 站比較中山、松江南京、板橋新埔，依到店日期及服務條件選店。",
